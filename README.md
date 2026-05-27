@@ -1,4 +1,2 @@
 # Delmon-Diver-GaminProject
 
-
-## steps
